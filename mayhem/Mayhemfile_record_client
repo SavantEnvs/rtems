@@ -1,0 +1,9 @@
+project: savantenvs/rtems
+target: record_client
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/record_client/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_record_client
+    libfuzzer: true
+    timeout: 10

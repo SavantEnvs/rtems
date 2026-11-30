@@ -1,0 +1,8 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git (the grader uses the history),
+# minus local build outputs. build.sh recreates everything under mayhem/build/.
+mayhem/build/
+ctrf-report.json
+**/*.o
+**/crash-*
+**/leak-*
+**/timeout-*
