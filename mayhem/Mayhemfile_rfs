@@ -1,0 +1,9 @@
+project: savantenvs/rtems
+target: rfs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rfs/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_rfs
+    libfuzzer: true
+    timeout: 10

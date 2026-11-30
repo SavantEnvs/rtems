@@ -1,0 +1,9 @@
+project: savantenvs/rtems
+target: dosfs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dosfs/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_dosfs
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/rtems
+target: untar_txz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/untar_txz/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_untar_txz
+    libfuzzer: true
+    timeout: 10
